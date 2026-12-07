@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pixelloud.github.io/site-t2-2-a9ju/sitemap.xml
